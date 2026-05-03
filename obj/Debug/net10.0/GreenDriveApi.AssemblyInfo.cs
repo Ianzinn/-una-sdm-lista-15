@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GreenDriveApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5148dda47d69849ac559edae45aa738b83cc6e2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("GreenDriveApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GreenDriveApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

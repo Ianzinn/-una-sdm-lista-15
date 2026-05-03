@@ -149,3 +149,4 @@
 /Users/ian_santana/Documents/GreenDriveApi/obj/Debug/net10.0/GreenDriveApi.pdb
 /Users/ian_santana/Documents/GreenDriveApi/obj/Debug/net10.0/GreenDriveApi.genruntimeconfig.cache
 /Users/ian_santana/Documents/GreenDriveApi/obj/Debug/net10.0/ref/GreenDriveApi.dll
+/Users/ian_santana/Documents/GreenDriveApi/obj/Debug/net10.0/GreenDriveApi.sourcelink.json
