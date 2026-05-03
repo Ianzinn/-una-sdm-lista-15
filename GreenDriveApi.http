@@ -1,0 +1,6 @@
+@GreenDriveApi_HostAddress = http://localhost:5185
+
+GET {{GreenDriveApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
